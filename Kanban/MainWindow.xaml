@@ -1,0 +1,157 @@
+<Window x:Class="Kanban.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Kanban"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="2100" Width="3800" MinHeight="2100" MinWidth="3800">
+    <Window.Resources>
+        <local:BrushConverter x:Key="BrushConverter" />
+        <DataTemplate x:Key="RowTemplate">
+            <Border BorderBrush="Gray" BorderThickness="0,0,0,1" Height="100" />
+        </DataTemplate>
+        <DataTemplate x:Key="SeparatorTemplate">
+            <local:Separateur />
+        </DataTemplate>
+        <local:RowItemTemplateSelector x:Key="RowItemTemplateSelector" 
+                                        RowTemplate="{StaticResource RowTemplate}" 
+                                        SeparatorTemplate="{StaticResource SeparatorTemplate}" />
+    </Window.Resources>
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+        <Menu Grid.Row="0" HorizontalAlignment="Stretch">
+            <MenuItem Header="Mode">
+                <MenuItem Header="Interaction" />
+                <MenuItem Header="Consultation" />
+            </MenuItem>
+            <MenuItem Header="Pointage" Click="MenuItem_Click">
+                <MenuItem Header="Présences" />
+            </MenuItem>
+            <MenuItem Header="Configuration">
+                <MenuItem Header="Préférences" Click="AffichePreferences"/>
+            </MenuItem>
+            <MenuItem Header="A propos" Click="AfficheApropos" />
+        </Menu>
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Auto">
+            <UniformGrid x:Name="Colonne1" Columns="16">
+                <Border BorderBrush="Gray" BorderThickness="1">
+                    <Grid>
+                        <ScrollViewer VerticalScrollBarVisibility="Visible" HorizontalScrollBarVisibility="Disabled" MaxHeight="2100">
+                            <ItemsControl x:Name="Column1Rows" ItemTemplateSelector="{StaticResource RowItemTemplateSelector}" />
+                        </ScrollViewer>
+                    </Grid>
+                </Border>
+                <Border BorderBrush="Gray" BorderThickness="1">
+                    <Grid>
+                        <ScrollViewer VerticalScrollBarVisibility="Hidden" HorizontalScrollBarVisibility="Disabled" MaxHeight="2100">
+                            <ItemsControl x:Name="Column2Rows" ItemTemplateSelector="{StaticResource RowItemTemplateSelector}" />
+                        </ScrollViewer>
+                    </Grid>
+                </Border>
+                <Border BorderBrush="Gray" BorderThickness="1">
+                    <Grid>
+                        <ScrollViewer VerticalScrollBarVisibility="Hidden" HorizontalScrollBarVisibility="Disabled" MaxHeight="2100">
+                            <ItemsControl x:Name="Column3Rows" ItemTemplateSelector="{StaticResource RowItemTemplateSelector}" />
+                        </ScrollViewer>
+                    </Grid>
+                </Border>
+                <Border BorderBrush="Gray" BorderThickness="1">
+                    <Grid>
+                        <ScrollViewer VerticalScrollBarVisibility="Hidden" HorizontalScrollBarVisibility="Disabled" MaxHeight="2100">
+                            <ItemsControl x:Name="Column4Rows" ItemTemplateSelector="{StaticResource RowItemTemplateSelector}" />
+                        </ScrollViewer>
+                    </Grid>
+                </Border>
+                <Border BorderBrush="Gray" BorderThickness="1">
+                    <Grid>
+                        <ScrollViewer VerticalScrollBarVisibility="Hidden" HorizontalScrollBarVisibility="Disabled" MaxHeight="2100">
+                            <ItemsControl x:Name="Column5Rows" ItemTemplateSelector="{StaticResource RowItemTemplateSelector}" />
+                        </ScrollViewer>
+                    </Grid>
+                </Border>
+                <Border BorderBrush="Gray" BorderThickness="1">
+                    <Grid>
+                        <ScrollViewer VerticalScrollBarVisibility="Hidden" HorizontalScrollBarVisibility="Disabled" MaxHeight="2100">
+                            <ItemsControl x:Name="Column6Rows" ItemTemplateSelector="{StaticResource RowItemTemplateSelector}" />
+                        </ScrollViewer>
+                    </Grid>
+                </Border>
+                <Border BorderBrush="Gray" BorderThickness="1">
+                    <Grid>
+                        <ScrollViewer VerticalScrollBarVisibility="Hidden" HorizontalScrollBarVisibility="Disabled" MaxHeight="2100">
+                            <ItemsControl x:Name="Column7Rows" ItemTemplateSelector="{StaticResource RowItemTemplateSelector}" />
+                        </ScrollViewer>
+                    </Grid>
+                </Border>
+                <Border BorderBrush="Gray" BorderThickness="1">
+                    <Grid>
+                        <ScrollViewer VerticalScrollBarVisibility="Hidden" HorizontalScrollBarVisibility="Disabled" MaxHeight="2100">
+                            <ItemsControl x:Name="Column8Rows" ItemTemplateSelector="{StaticResource RowItemTemplateSelector}" />
+                        </ScrollViewer>
+                    </Grid>
+                </Border>
+                <Border BorderBrush="Gray" BorderThickness="1">
+                    <Grid>
+                        <ScrollViewer VerticalScrollBarVisibility="Hidden" HorizontalScrollBarVisibility="Disabled" MaxHeight="2100">
+                            <ItemsControl x:Name="Column9Rows" ItemTemplateSelector="{StaticResource RowItemTemplateSelector}" />
+                        </ScrollViewer>
+                    </Grid>
+                </Border>
+                <Border BorderBrush="Gray" BorderThickness="1">
+                    <Grid>
+                        <ScrollViewer VerticalScrollBarVisibility="Hidden" HorizontalScrollBarVisibility="Disabled" MaxHeight="2100">
+                            <ItemsControl x:Name="Column10Rows" ItemTemplateSelector="{StaticResource RowItemTemplateSelector}" />
+                        </ScrollViewer>
+                    </Grid>
+                </Border>
+                <Border BorderBrush="Gray" BorderThickness="1">
+                    <Grid>
+                        <ScrollViewer VerticalScrollBarVisibility="Hidden" HorizontalScrollBarVisibility="Disabled" MaxHeight="2100">
+                            <ItemsControl x:Name="Column11Rows" ItemTemplateSelector="{StaticResource RowItemTemplateSelector}" />
+                        </ScrollViewer>
+                    </Grid>
+                </Border>
+                <Border BorderBrush="Gray" BorderThickness="1">
+                    <Grid>
+                        <ScrollViewer VerticalScrollBarVisibility="Hidden" HorizontalScrollBarVisibility="Disabled" MaxHeight="2100">
+                            <ItemsControl x:Name="Column12Rows" ItemTemplateSelector="{StaticResource RowItemTemplateSelector}" />
+                        </ScrollViewer>
+                    </Grid>
+                </Border>
+                <Border BorderBrush="Gray" BorderThickness="1">
+                    <Grid>
+                        <ScrollViewer VerticalScrollBarVisibility="Hidden" HorizontalScrollBarVisibility="Disabled" MaxHeight="2100">
+                            <ItemsControl x:Name="Column13Rows" ItemTemplateSelector="{StaticResource RowItemTemplateSelector}" />
+                        </ScrollViewer>
+                    </Grid>
+                </Border>
+                <Border BorderBrush="Gray" BorderThickness="1">
+                    <Grid>
+                        <ScrollViewer VerticalScrollBarVisibility="Hidden" HorizontalScrollBarVisibility="Disabled" MaxHeight="2100">
+                            <ItemsControl x:Name="Column14Rows" ItemTemplateSelector="{StaticResource RowItemTemplateSelector}" />
+                        </ScrollViewer>
+                    </Grid>
+                </Border>
+                <Border BorderBrush="Gray" BorderThickness="1">
+                    <Grid>
+                        <ScrollViewer VerticalScrollBarVisibility="Hidden" HorizontalScrollBarVisibility="Disabled" MaxHeight="2100">
+                            <ItemsControl x:Name="Column15Rows" ItemTemplateSelector="{StaticResource RowItemTemplateSelector}" />
+                        </ScrollViewer>
+                    </Grid>
+                </Border>
+                <Border BorderBrush="Gray" BorderThickness="1">
+                    <Grid>
+                        <ScrollViewer VerticalScrollBarVisibility="Hidden" HorizontalScrollBarVisibility="Disabled" MaxHeight="2100">
+                            <ItemsControl x:Name="Column16Rows" ItemTemplateSelector="{StaticResource RowItemTemplateSelector}" />
+                        </ScrollViewer>
+                    </Grid>
+                </Border>
+            </UniformGrid>
+        </ScrollViewer>
+    </Grid>
+</Window>
+

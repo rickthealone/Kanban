@@ -1,0 +1,74 @@
+﻿<UserControl x:Class="Kanban.Carton"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:Kanban"
+             mc:Ignorable="d" 
+             Height="100" Width="235"
+             BorderBrush="#FF3E3E42" BorderThickness="1">
+    <Grid>
+        <TextBox x:Name="TBdi" HorizontalAlignment="Left" Height="19" Margin="1,24,0,0" TextWrapping="Wrap" Text="TB di" VerticalAlignment="Top" Width="77" FontSize="10"/>
+        <TextBox x:Name="TBatelier" HorizontalAlignment="Left" Height="19" Margin="81,24,0,0" TextWrapping="Wrap" Text="TB atelier" VerticalAlignment="Top" Width="77" FontSize="10"/>
+        <TextBox x:Name="TBappareil" HorizontalAlignment="Left" Height="19" Margin="160,24,0,0" TextWrapping="Wrap" Text="TB appareil" VerticalAlignment="Top" Width="71" FontSize="10"/>
+        <TextBox x:Name="TBdescription" HorizontalAlignment="Center" Height="40" Margin="0,46,0,0" TextWrapping="Wrap" Text="TB Description" VerticalAlignment="Top" Width="230" FontSize="10"/>
+        <Label x:Name="ET1" Content="" HorizontalAlignment="Left" Height="12" Margin="2,2,0,0" VerticalAlignment="Top" Width="13" BorderBrush="Black" BorderThickness="1,1,1,1" FontSize="5" Padding="0,0,0,0" FontWeight="Bold" HorizontalContentAlignment="Center" VerticalContentAlignment="Center"/>
+        <Label x:Name="ET2" Content="" HorizontalAlignment="Left" Height="12" Margin="14,2,0,0" VerticalAlignment="Top" Width="13" BorderBrush="Black" BorderThickness="1,1,1,1" FontSize="5" Padding="0,0,0,0" FontWeight="Bold" HorizontalContentAlignment="Center" VerticalContentAlignment="Center"/>
+        <Label x:Name="ET3" Content="" HorizontalAlignment="Left" Height="12" Margin="26,2,0,0" VerticalAlignment="Top" Width="13" BorderBrush="Black" BorderThickness="1,1,1,1" FontSize="5" Padding="0,0,0,0" FontWeight="Bold" HorizontalContentAlignment="Center" VerticalContentAlignment="Center"/>
+        <Label x:Name="ET4" Content="" HorizontalAlignment="Left" Height="12" Margin="38,2,0,0" VerticalAlignment="Top" Width="13" BorderBrush="Black" BorderThickness="1,1,1,1" FontSize="5" Padding="0,0,0,0" FontWeight="Bold" HorizontalContentAlignment="Center" VerticalContentAlignment="Center"/>
+        <Label x:Name="ET5" Content="" HorizontalAlignment="Left" Height="12" Margin="50,2,0,0" VerticalAlignment="Top" Width="13" BorderBrush="Black" BorderThickness="1,1,1,1" FontSize="5" Padding="0,0,0,0" FontWeight="Bold" HorizontalContentAlignment="Center" VerticalContentAlignment="Center"/>
+        <Label x:Name="ET6" Content="" HorizontalAlignment="Left" Height="12" Margin="62,2,0,0" VerticalAlignment="Top" Width="13" BorderBrush="Black" BorderThickness="1,1,1,1" FontSize="5" Padding="0,0,0,0" FontWeight="Bold" HorizontalContentAlignment="Center" VerticalContentAlignment="Center"/>
+        <Label x:Name="ET7" Content="" HorizontalAlignment="Left" Height="12" Margin="74,2,0,0" VerticalAlignment="Top" Width="13" BorderBrush="Black" BorderThickness="1,1,1,1" FontSize="5" Padding="0,0,0,0" FontWeight="Bold" HorizontalContentAlignment="Center" VerticalContentAlignment="Center"/>
+        <Label x:Name="ET8" Content="" HorizontalAlignment="Left" Height="12" Margin="86,2,0,0" VerticalAlignment="Top" Width="13" BorderBrush="Black" BorderThickness="1,1,1,1" FontSize="5" Padding="0,0,0,0" FontWeight="Bold" HorizontalContentAlignment="Center" VerticalContentAlignment="Center"/>
+        <Label x:Name="ET9" Content="" HorizontalAlignment="Left" Height="12" Margin="98,2,0,0" VerticalAlignment="Top" Width="13" BorderBrush="Black" BorderThickness="1,1,1,1" FontSize="5" Padding="0,0,0,0" FontWeight="Bold" HorizontalContentAlignment="Center" VerticalContentAlignment="Center"/>
+        <Label x:Name="ET10" Content="" HorizontalAlignment="Center" Height="12" Margin="0,2,0,0" VerticalAlignment="Top" Width="13" BorderBrush="Black" BorderThickness="1,1,1,1" FontSize="5" Padding="0,0,0,0" FontWeight="Bold" HorizontalContentAlignment="Center" VerticalContentAlignment="Center"/>
+        <Label x:Name="ET11" Content="" HorizontalAlignment="Left" Height="12" Margin="122,2,0,0" VerticalAlignment="Top" Width="13" BorderBrush="Black" BorderThickness="1,1,1,1" FontSize="5" Padding="0,0,0,0" FontWeight="Bold" HorizontalContentAlignment="Center" VerticalContentAlignment="Center"/>
+        <Label x:Name="ET12" Content="" HorizontalAlignment="Left" Height="12" Margin="134,2,0,0" VerticalAlignment="Top" Width="13" BorderBrush="Black" BorderThickness="1,1,1,1" FontSize="5" Padding="0,0,0,0" FontWeight="Bold" HorizontalContentAlignment="Center" VerticalContentAlignment="Center"/>
+        <Label x:Name="ET13" Content="" HorizontalAlignment="Left" Height="12" Margin="146,2,0,0" VerticalAlignment="Top" Width="13" BorderBrush="Black" BorderThickness="1,1,1,1" FontSize="5" Padding="0,0,0,0" FontWeight="Bold" HorizontalContentAlignment="Center" VerticalContentAlignment="Center"/>
+        <Label x:Name="ET14" Content="" HorizontalAlignment="Left" Height="12" Margin="158,2,0,0" VerticalAlignment="Top" Width="13" BorderBrush="Black" BorderThickness="1,1,1,1" FontSize="5" Padding="0,0,0,0" FontWeight="Bold" HorizontalContentAlignment="Center" VerticalContentAlignment="Center"/>
+        <Label x:Name="ET15" Content="" HorizontalAlignment="Left" Height="12" Margin="170,2,0,0" VerticalAlignment="Top" Width="13" BorderBrush="Black" BorderThickness="1,1,1,1" FontSize="5" Padding="0,0,0,0" FontWeight="Bold" HorizontalContentAlignment="Center" VerticalContentAlignment="Center"/>
+        <Label x:Name="ET16" Content="" HorizontalAlignment="Left" Height="12" Margin="182,2,0,0" VerticalAlignment="Top" Width="13" BorderBrush="Black" BorderThickness="1,1,1,1" FontSize="5" Padding="0,0,0,0" FontWeight="Bold" HorizontalContentAlignment="Center" VerticalContentAlignment="Center"/>
+        <Label x:Name="ET17" Content="" HorizontalAlignment="Left" Height="12" Margin="194,2,0,0" VerticalAlignment="Top" Width="13" BorderBrush="Black" BorderThickness="1,1,1,1" FontSize="5" Padding="0,0,0,0" FontWeight="Bold" HorizontalContentAlignment="Center" VerticalContentAlignment="Center"/>
+        <Label x:Name="ET18" Content="" HorizontalAlignment="Left" Height="12" Margin="206,2,0,0" VerticalAlignment="Top" Width="13" BorderBrush="Black" BorderThickness="1,1,1,1" FontSize="5" Padding="0,0,0,0" FontWeight="Bold" HorizontalContentAlignment="Center" VerticalContentAlignment="Center"/>
+        <Label x:Name="ET19" Content="" HorizontalAlignment="Left" Height="12" Margin="218,2,0,0" VerticalAlignment="Top" Width="13" BorderBrush="Black" BorderThickness="1,1,1,1" FontSize="5" Padding="0,0,0,0" FontWeight="Bold" HorizontalContentAlignment="Center" VerticalContentAlignment="Center"/>
+        <Label x:Name="BF1" Content="" HorizontalAlignment="Left" Height="8" Margin="2,13,0,0" VerticalAlignment="Top" Width="7" BorderBrush="Black" BorderThickness="1,1,1,1" Padding="0,0,0,0"/>
+        <Label x:Name="BP1" Content="" HorizontalAlignment="Left" Height="8" Margin="8,13,0,0" VerticalAlignment="Top" Width="7" BorderBrush="Black" BorderThickness="1,1,1,1" Padding="0,0,0,0"/>
+        <Label x:Name="BF2" Content="" HorizontalAlignment="Left" Height="8" Margin="14,13,0,0" VerticalAlignment="Top" Width="7" BorderBrush="Black" BorderThickness="1,1,1,1" Padding="0,0,0,0"/>
+        <Label x:Name="BP2" Content="" HorizontalAlignment="Left" Height="8" Margin="20,13,0,0" VerticalAlignment="Top" Width="7" BorderBrush="Black" BorderThickness="1,1,1,1" Padding="0,0,0,0"/>
+        <Label x:Name="BF3" Content="" HorizontalAlignment="Left" Height="8" Margin="26,13,0,0" VerticalAlignment="Top" Width="7" BorderBrush="Black" BorderThickness="1,1,1,1" Padding="0,0,0,0"/>
+        <Label x:Name="BP3" Content="" HorizontalAlignment="Left" Height="8" Margin="32,13,0,0" VerticalAlignment="Top" Width="7" BorderBrush="Black" BorderThickness="1,1,1,1" Padding="0,0,0,0"/>
+        <Label x:Name="BF4" Content="" HorizontalAlignment="Left" Height="8" Margin="38,13,0,0" VerticalAlignment="Top" Width="7" BorderBrush="Black" BorderThickness="1,1,1,1" Padding="0,0,0,0"/>
+        <Label x:Name="BP4" Content="" HorizontalAlignment="Left" Height="8" Margin="44,13,0,0" VerticalAlignment="Top" Width="7" BorderBrush="Black" BorderThickness="1,1,1,1" Padding="0,0,0,0"/>
+        <Label x:Name="BF6" Content="" HorizontalAlignment="Left" Height="8" Margin="62,13,0,0" VerticalAlignment="Top" Width="7" BorderBrush="Black" BorderThickness="1,1,1,1" Padding="0,0,0,0"/>
+        <Label x:Name="BP6" Content="" HorizontalAlignment="Left" Height="8" Margin="68,13,0,0" VerticalAlignment="Top" Width="7" BorderBrush="Black" BorderThickness="1,1,1,1" Padding="0,0,0,0"/>
+        <Label x:Name="BF7" Content="" HorizontalAlignment="Left" Height="8" Margin="74,13,0,0" VerticalAlignment="Top" Width="7" BorderBrush="Black" BorderThickness="1,1,1,1" Padding="0,0,0,0"/>
+        <Label x:Name="BP7" Content="" HorizontalAlignment="Left" Height="8" Margin="80,13,0,0" VerticalAlignment="Top" Width="7" BorderBrush="Black" BorderThickness="1,1,1,1" Padding="0,0,0,0"/>
+        <Label x:Name="BF8" Content="" HorizontalAlignment="Left" Height="8" Margin="86,13,0,0" VerticalAlignment="Top" Width="7" BorderBrush="Black" BorderThickness="1,1,1,1" Padding="0,0,0,0"/>
+        <Label x:Name="BP8" Content="" HorizontalAlignment="Left" Height="8" Margin="92,13,0,0" VerticalAlignment="Top" Width="7" BorderBrush="Black" BorderThickness="1,1,1,1" Padding="0,0,0,0"/>
+        <Label x:Name="BF9" Content="" HorizontalAlignment="Left" Height="8" Margin="98,13,0,0" VerticalAlignment="Top" Width="7" BorderBrush="Black" BorderThickness="1,1,1,1" Padding="0,0,0,0"/>
+        <Label x:Name="BP9" Content="" HorizontalAlignment="Left" Height="8" Margin="104,13,0,0" VerticalAlignment="Top" Width="7" BorderBrush="Black" BorderThickness="1,1,1,1" Padding="0,0,0,0"/>
+        <Label x:Name="BF5" Content="" HorizontalAlignment="Left" Height="8" Margin="50,13,0,0" VerticalAlignment="Top" Width="7" BorderBrush="Black" BorderThickness="1,1,1,1" Padding="0,0,0,0"/>
+        <Label x:Name="BP5" Content="" HorizontalAlignment="Left" Height="8" Margin="56,13,0,0" VerticalAlignment="Top" Width="7" BorderBrush="Black" BorderThickness="1,1,1,1" Padding="0,0,0,0"/>
+        <Label x:Name="BF11" Content="" HorizontalAlignment="Left" Height="8" Margin="122,13,0,0" VerticalAlignment="Top" Width="7" BorderBrush="Black" BorderThickness="1,1,1,1" Padding="0,0,0,0"/>
+        <Label x:Name="BP11" Content="" HorizontalAlignment="Left" Height="8" Margin="128,13,0,0" VerticalAlignment="Top" Width="7" BorderBrush="Black" BorderThickness="1,1,1,1" Padding="0,0,0,0"/>
+        <Label x:Name="BF12" Content="" HorizontalAlignment="Left" Height="8" Margin="134,13,0,0" VerticalAlignment="Top" Width="7" BorderBrush="Black" BorderThickness="1,1,1,1" Padding="0,0,0,0"/>
+        <Label x:Name="BP12" Content="" HorizontalAlignment="Left" Height="8" Margin="140,13,0,0" VerticalAlignment="Top" Width="7" BorderBrush="Black" BorderThickness="1,1,1,1" Padding="0,0,0,0"/>
+        <Label x:Name="BF13" Content="" HorizontalAlignment="Left" Height="8" Margin="146,13,0,0" VerticalAlignment="Top" Width="7" BorderBrush="Black" BorderThickness="1,1,1,1" Padding="0,0,0,0"/>
+        <Label x:Name="BP13" Content="" HorizontalAlignment="Left" Height="8" Margin="152,13,0,0" VerticalAlignment="Top" Width="7" BorderBrush="Black" BorderThickness="1,1,1,1" Padding="0,0,0,0"/>
+        <Label x:Name="BF10" Content="" HorizontalAlignment="Left" Height="8" Margin="110,13,0,0" VerticalAlignment="Top" Width="7" BorderBrush="Black" BorderThickness="1,1,1,1" Padding="0,0,0,0"/>
+        <Label x:Name="BP10" Content="" HorizontalAlignment="Left" Height="8" Margin="116,13,0,0" VerticalAlignment="Top" Width="7" BorderBrush="Black" BorderThickness="1,1,1,1" Padding="0,0,0,0"/>
+        <Button Content="Détails" HorizontalAlignment="Left" Height="10" Margin="68,87,0,0" VerticalAlignment="Top" Width="106" FontSize="6" Padding="0,0,0,0"/>
+        <Label x:Name="BF14" Content="" HorizontalAlignment="Left" Height="8" Margin="158,13,0,0" VerticalAlignment="Top" Width="7" BorderBrush="Black" BorderThickness="1,1,1,1" Padding="0,0,0,0"/>
+        <Label x:Name="BP14" Content="" HorizontalAlignment="Left" Height="8" Margin="164,13,0,0" VerticalAlignment="Top" Width="7" BorderBrush="Black" BorderThickness="1,1,1,1" Padding="0,0,0,0"/>
+        <Label x:Name="BF15" Content="" HorizontalAlignment="Left" Height="8" Margin="170,13,0,0" VerticalAlignment="Top" Width="7" BorderBrush="Black" BorderThickness="1,1,1,1" Padding="0,0,0,0"/>
+        <Label x:Name="BP15" Content="" HorizontalAlignment="Left" Height="8" Margin="176,13,0,0" VerticalAlignment="Top" Width="7" BorderBrush="Black" BorderThickness="1,1,1,1" Padding="0,0,0,0"/>
+        <Label x:Name="BF16" Content="" HorizontalAlignment="Left" Height="8" Margin="182,13,0,0" VerticalAlignment="Top" Width="7" BorderBrush="Black" BorderThickness="1,1,1,1" Padding="0,0,0,0"/>
+        <Label x:Name="BP16" Content="" HorizontalAlignment="Left" Height="8" Margin="188,13,0,0" VerticalAlignment="Top" Width="7" BorderBrush="Black" BorderThickness="1,1,1,1" Padding="0,0,0,0"/>
+        <Label x:Name="BF17" Content="" HorizontalAlignment="Left" Height="8" Margin="194,13,0,0" VerticalAlignment="Top" Width="7" BorderBrush="Black" BorderThickness="1,1,1,1" Padding="0,0,0,0"/>
+        <Label x:Name="BP17" Content="" HorizontalAlignment="Left" Height="8" Margin="200,13,0,0" VerticalAlignment="Top" Width="7" BorderBrush="Black" BorderThickness="1,1,1,1" Padding="0,0,0,0"/>
+        <Label x:Name="BF18" Content="" HorizontalAlignment="Left" Height="8" Margin="206,13,0,0" VerticalAlignment="Top" Width="7" BorderBrush="Black" BorderThickness="1,1,1,1" Padding="0,0,0,0"/>
+        <Label x:Name="BP18" Content="" HorizontalAlignment="Left" Height="8" Margin="212,13,0,0" VerticalAlignment="Top" Width="7" BorderBrush="Black" BorderThickness="1,1,1,1" Padding="0,0,0,0"/>
+        <Label x:Name="BF19" Content="" HorizontalAlignment="Left" Height="8" Margin="218,13,0,0" VerticalAlignment="Top" Width="7" BorderBrush="Black" BorderThickness="1,1,1,1" Padding="0,0,0,0"/>
+        <Label x:Name="BP19" Content="" HorizontalAlignment="Left" Height="8" Margin="224,13,0,0" VerticalAlignment="Top" Width="7" BorderBrush="Black" BorderThickness="1,1,1,1" Padding="0,0,0,0"/>
+    </Grid>
+</UserControl>
