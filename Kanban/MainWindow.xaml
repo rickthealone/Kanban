@@ -33,7 +33,9 @@
             </MenuItem>
             <MenuItem Header="Configuration">
                 <MenuItem Header="Préférences" Click="AffichePreferences"/>
+                <MenuItem Header="Tester l'économiseur" Click="TesterEconomiseur_Click"/>
             </MenuItem>
+            <MenuItem Header="Capture PDF" Click="CapturePdf_Click" />
             <MenuItem Header="A propos" Click="AfficheApropos" />
         </Menu>
         <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Auto">

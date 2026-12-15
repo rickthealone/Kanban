@@ -29,6 +29,7 @@ namespace Kanban
 
     public partial class MainWindow : Window
     {
+        private EconomiseurController? economiseur;
         public IEnumerable<int> StandardColumnRows { get; } = Enumerable.Range(1, 20);
 
         private List<RowItem> BuildColumnRows(int rowCount, int separatorRow1, string separatorColor1, string separatorText1, 
@@ -72,12 +73,11 @@ namespace Kanban
                 InitializeComponent();
 
                 // Charge les préférences depuis le fichier JSON
-                var preferencesPath = System.IO.Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "preferences.json");
                 var preferences = new Preferences();
 
-                if (System.IO.File.Exists(preferencesPath))
+                if (System.IO.File.Exists(PreferencesPath.FilePath))
                 {
-                    string json = System.IO.File.ReadAllText(preferencesPath);
+                    string json = System.IO.File.ReadAllText(PreferencesPath.FilePath);
                     var prefs = System.Text.Json.JsonSerializer.Deserialize<Preferences>(json);
                     if (prefs != null)
                     {
@@ -281,6 +281,8 @@ namespace Kanban
     
                 // Colonne 16 : sans séparateur "EN COURS"
                 Column16Rows.ItemsSource = BuildColumnRows(20, 0, "", "", 0, "", "", preferences.C16T ?? "", preferences.C16C ?? "");
+                economiseur = new EconomiseurController(this);
+                Loaded += (_, _) => economiseur.ReloadPreferences();
             }
             catch (Exception ex)
             {
@@ -295,8 +297,14 @@ namespace Kanban
         private void AffichePreferences(object sender, RoutedEventArgs e)
         {
             PagePreferences preferencesWindow = new PagePreferences();
+            preferencesWindow.PreferencesSaved += (_, _) => economiseur?.ReloadPreferences();
             preferencesWindow.Show();
 
+        }
+
+        private void TesterEconomiseur_Click(object sender, RoutedEventArgs e)
+        {
+            Dispatcher.BeginInvoke(new Action(() => economiseur?.Test()), System.Windows.Threading.DispatcherPriority.Background);
         }
 
         // - 2 - Affiche la fenêtre "A propos"
@@ -311,6 +319,28 @@ namespace Kanban
             //Affiche la PagePointage
             PagePointage pointageWindow = new PagePointage();
             pointageWindow.Show();
+        }
+
+        // Génère une capture PDF A2 du tableau dans le répertoire EmplCapture
+        private void CapturePdf_Click(object sender, RoutedEventArgs e)
+        {
+            try
+            {
+                // Relit le fichier pour tenir compte d'une sauvegarde récente des préférences
+                string? repertoire = PreferencesData.EmplCapture;
+                if (File.Exists(PreferencesPath.FilePath))
+                {
+                    var prefs = JsonSerializer.Deserialize<Preferences>(File.ReadAllText(PreferencesPath.FilePath));
+                    repertoire = prefs?.EmplCapture;
+                }
+
+                string chemin = Kanban.CapturePdf.Generer(Colonne1, repertoire);
+                MessageBox.Show("Capture enregistrée :\n" + chemin, "Capture PDF");
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Échec de la capture PDF :\n" + ex.Message, "Capture PDF", MessageBoxButton.OK, MessageBoxImage.Error);
+            }
         }
     }
 }

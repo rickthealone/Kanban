@@ -155,23 +155,23 @@
         <Button x:Name="SaveButton" Content="Enregistrer" HorizontalAlignment="Left" Height="40" Margin="890,1387,0,0" VerticalAlignment="Top" Width="100" Click="SaveButton_Click" FontSize="16" RenderTransformOrigin="0.523,11.884"/>
         <Label Content="Modification des préférences" HorizontalAlignment="Left" Height="44" Margin="250,10,0,0" VerticalAlignment="Top" Width="486" FontSize="24" HorizontalContentAlignment="Center" VerticalContentAlignment="Center"/>
         <Label Content="Pensez à redémarrer l'application après modification" HorizontalAlignment="Center" Height="30" Margin="0,59,0,0" VerticalAlignment="Top" Width="300" VerticalContentAlignment="Center" HorizontalContentAlignment="Center"/>
-        <Label Content="Emplacement Cartes Actives" HorizontalAlignment="Left" Height="26" Margin="10,795,0,0" VerticalAlignment="Top" Width="179"/>
-        <Label Content="Emplacement Cartes Archivées" HorizontalAlignment="Left" Height="26" Margin="10,826,0,0" VerticalAlignment="Top" Width="179"/>
-        <Label Content="Emplacement Base de données" HorizontalAlignment="Left" Height="26" Margin="10,857,0,0" VerticalAlignment="Top" Width="179"/>
-        <TextBox x:Name="EmplCartesActives" HorizontalAlignment="Left" Height="26" Margin="200,795,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="243"/>
-        <TextBox x:Name="EmplCartesArchivees" HorizontalAlignment="Left" Height="26" Margin="200,826,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="242"/>
-        <TextBox x:Name="EmplBaseDonnees" HorizontalAlignment="Left" Height="26" Margin="200,857,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="243"/>
-        <TextBox x:Name="EmplPointage" HorizontalAlignment="Left" Height="26" Margin="200,888,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="243"/>
-        <Label Content="Emplacement Pointage" HorizontalAlignment="Left" Height="26" Margin="10,888,0,0" VerticalAlignment="Top" Width="179"/>
-        <Label Content="Emplacement Economiseur" HorizontalAlignment="Left" Height="26" Margin="10,919,0,0" VerticalAlignment="Top" Width="179"/>
-        <TextBox x:Name="EmplEconomiseur" HorizontalAlignment="Left" Height="26" Margin="200,919,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="243"/>
-        <Label Content="Délai Economiseur  (minutes)" HorizontalAlignment="Left" Height="26" Margin="458,919,0,0" VerticalAlignment="Top" Width="191"/>
-        <Label Content="Délai actualisation cartes  (minutes)" HorizontalAlignment="Left" Height="26" Margin="458,795,0,0" VerticalAlignment="Top" Width="200"/>
-        <Label Content="Emplacement Capture PDF" HorizontalAlignment="Left" Height="26" Margin="10,950,0,0" VerticalAlignment="Top" Width="179"/>
-        <Label Content="Délai Capture PDF (minutes)" HorizontalAlignment="Left" Height="26" Margin="458,950,0,0" VerticalAlignment="Top" Width="192"/>
-        <TextBox x:Name="DelaiActuCartes" HorizontalAlignment="Left" Height="26" Margin="663,795,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="103"/>
-        <TextBox x:Name="DelaiEconomiseur" HorizontalAlignment="Left" Height="26" Margin="663,919,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="103"/>
-        <TextBox x:Name="DelaiCapture" HorizontalAlignment="Left" Height="26" Margin="663,950,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="103"/>
-        <TextBox x:Name="EmplCapture" HorizontalAlignment="Left" Height="26" Margin="200,950,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="243"/>
+        <Label Content="Emplacement Cartes Actives" HorizontalAlignment="Left" Height="26" Margin="10,827,0,0" VerticalAlignment="Top" Width="179"/>
+        <Label Content="Emplacement Cartes Archivées" HorizontalAlignment="Left" Height="26" Margin="10,901,0,0" VerticalAlignment="Top" Width="179"/>
+        <Label Content="Emplacement Base de données" HorizontalAlignment="Left" Height="26" Margin="10,976,0,0" VerticalAlignment="Top" Width="179"/>
+        <TextBox x:Name="EmplCartesActives" HorizontalAlignment="Left" Height="46" Margin="200,827,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="450"/>
+        <TextBox x:Name="EmplCartesArchivees" HorizontalAlignment="Left" Height="45" Margin="200,901,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="449"/>
+        <TextBox x:Name="EmplBaseDonnees" HorizontalAlignment="Left" Height="45" Margin="200,976,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="449"/>
+        <TextBox x:Name="EmplPointage" HorizontalAlignment="Left" Height="43" Margin="200,1043,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="449"/>
+        <Label Content="Emplacement Pointage" HorizontalAlignment="Left" Height="26" Margin="10,1043,0,0" VerticalAlignment="Top" Width="179"/>
+        <Label Content="Emplacement Economiseur" HorizontalAlignment="Left" Height="26" Margin="10,1105,0,0" VerticalAlignment="Top" Width="179"/>
+        <TextBox x:Name="EmplEconomiseur" HorizontalAlignment="Left" Height="46" Margin="200,1105,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="449"/>
+        <Label Content="Délai Economiseur  (minutes)" HorizontalAlignment="Left" Height="26" Margin="673,1100,0,0" VerticalAlignment="Top" Width="191"/>
+        <Label Content="Délai actualisation cartes  (minutes)" HorizontalAlignment="Left" Height="26" Margin="673,822,0,0" VerticalAlignment="Top" Width="200"/>
+        <Label Content="Emplacement Capture PDF" HorizontalAlignment="Left" Height="26" Margin="10,1173,0,0" VerticalAlignment="Top" Width="179"/>
+        <Label Content="Délai Capture PDF (minutes)" HorizontalAlignment="Left" Height="26" Margin="673,1168,0,0" VerticalAlignment="Top" Width="192"/>
+        <TextBox x:Name="DelaiActuCartes" HorizontalAlignment="Left" Height="26" Margin="878,822,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="103"/>
+        <TextBox x:Name="DelaiEconomiseur" HorizontalAlignment="Left" Height="26" Margin="878,1100,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="103"/>
+        <TextBox x:Name="DelaiCapture" HorizontalAlignment="Left" Height="26" Margin="878,1168,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="103"/>
+        <TextBox x:Name="EmplCapture" HorizontalAlignment="Left" Height="50" Margin="200,1173,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="449"/>
     </Grid>
 </Window>

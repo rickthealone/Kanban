@@ -126,13 +126,15 @@ namespace Kanban
         }
     public partial class PagePreferences : Window
     {
+        public event EventHandler? PreferencesSaved;
+
         public PagePreferences()
         {
             InitializeComponent();
             // Charger les préférences depuis le fichier Json
-            if (System.IO.File.Exists("preferences.json"))
+            if (System.IO.File.Exists(PreferencesPath.FilePath))
             {
-                string json = System.IO.File.ReadAllText("preferences.json");
+                string json = System.IO.File.ReadAllText(PreferencesPath.FilePath);
                 var preferences = System.Text.Json.JsonSerializer.Deserialize<Preferences>(json);
                 // Remplir les champs de saisie avec les valeurs des préférences
                 C1T.Text = preferences.C1T;
@@ -474,8 +476,9 @@ namespace Kanban
             // Sérialiser l'objet en JSON
             string json = System.Text.Json.JsonSerializer.Serialize(preferences);
             // Sauvegarder le JSON dans un fichier
-            System.IO.File.WriteAllText("preferences.json", json);
+            System.IO.File.WriteAllText(PreferencesPath.FilePath, json);
             MessageBox.Show("Préférences sauvegardées avec succès !");
+            PreferencesSaved?.Invoke(this, EventArgs.Empty);
 
 
         }
